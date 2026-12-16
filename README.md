@@ -93,14 +93,14 @@ Desenvolvo sistemas e soluções digitais que unem software, dados e automação
 
 ## 🎓 Formação e estudos
 
-- Pós-graduando em **Ciência de Dados** (PUC)
-- Pós-graduando em **Inteligência Artificial** (UNIFACS)
+- Pós-graduado em **Ciência de Dados** (PUC Rio)
+- Pós-graduando em MBA em **Inteligência Artificial** (UNIFACS)
 
 ## 📫 Contato
 
 <div align="center">
 
-🌐 **Site:** [softwareit.dev.br](https://softwareit.dev.br) &nbsp;·&nbsp; 💼 **LinkedIn:** [linkedin.com/in/edilsonmonteironeto](https://www.linkedin.com/in/edilsonmonteironeto) &nbsp;·&nbsp; ✉️ **E-mail:** [edilsonmn@softwareit.net.br](mailto:edilsonmn@softwareit.net.br)
+🌐 **Site:** [softwareit.dev.br](https://softwareit.dev.br) &nbsp;·&nbsp; 💼 **LinkedIn:** [https://www.linkedin.com/in/edilsonmonteironeto/](https://www.linkedin.com/in/edilsonmonteironeto/) &nbsp;·&nbsp; ✉️ **E-mail:** [edilsonmn@softwareit.net.br](mailto:edilsonmn@softwareit.net.br) &nbsp;·&nbsp; 📸 **Instagram da Software IT:** [instagram.com/softwareit25](https://www.instagram.com/softwareit25/)
 
 <br />
 
