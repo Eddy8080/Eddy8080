@@ -100,7 +100,7 @@ Desenvolvo sistemas e soluções digitais que unem software, dados e automação
 
 <div align="center">
 
-🌐 **Site:** [softwareit.dev.br](https://softwareit.dev.br) &nbsp;·&nbsp; 💼 **LinkedIn:** [https://www.linkedin.com/in/edilsonmonteironeto/](https://www.linkedin.com/in/edilsonmonteironeto/) &nbsp;·&nbsp; ✉️ **E-mail:** [edilsonmn@softwareit.net.br](mailto:edilsonmn@softwareit.net.br) &nbsp;·&nbsp; 📸 **Instagram da Software IT:** [instagram.com/softwareit25](https://www.instagram.com/softwareit25/)
+🌐 **Site:** [softwareit.dev.br](https://softwareit.dev.br) &nbsp;·&nbsp; [<img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" height="18" alt="LinkedIn" />](https://www.linkedin.com/in/edilsonmonteironeto/) **LinkedIn:** [https://www.linkedin.com/in/edilsonmonteironeto/](https://www.linkedin.com/in/edilsonmonteironeto/) &nbsp;·&nbsp; ✉️ **E-mail:** [edilsonmn@softwareit.net.br](mailto:edilsonmn@softwareit.net.br) &nbsp;·&nbsp; [<img src="https://cdn.simpleicons.org/instagram/E4405F" width="18" height="18" alt="Instagram" />](https://www.instagram.com/softwareit25/) **Instagram da Software IT:** [instagram.com/softwareit25](https://www.instagram.com/softwareit25/)
 
 <br />
 
